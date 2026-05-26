@@ -1,0 +1,10 @@
+.DS_Store
+ConsoleDebugger
+MiddleTap
+MiddleTapBinary
+hello
+test_dlopen
+test_no_import
+test_objc
+middletap_debug.log
+middletap_pid.txt
